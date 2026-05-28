@@ -1,0 +1,21 @@
+tunnel: 88a13d52-db7e-4157-b92b-d83ae1daa36c
+credentials-file: /etc/cloudflared/88a13d52-db7e-4157-b92b-d83ae1daa36c.json
+
+ingress:
+  - hostname: app.harimartbersaudara.com
+    service: http://127.0.0.1:8080
+    originRequest:
+      httpHostHeader: app.harimartbersaudara.com
+  - hostname: api.harimartbersaudara.com
+    service: http://127.0.0.1:8080
+    originRequest:
+      httpHostHeader: api.harimartbersaudara.com
+  - hostname: ikodio.com
+    service: http://127.0.0.1:8080
+    originRequest:
+      httpHostHeader: ikodio.com
+  - hostname: www.ikodio.com
+    service: http://127.0.0.1:8080
+    originRequest:
+      httpHostHeader: www.ikodio.com
+  - service: http_status:404
